@@ -9,3 +9,12 @@ IOT(Internet of Things)는 2005년에 사물인터넷에 대한 보고서를 발
 3. android phone
 4. android wear - optional
 
+# Function
+1. turn on and off Home Appliances by relay module
+2. Infrared remote control
+3. Mesure Humidity & Temperature
+
+# Reference
+http://www.lirc.org/
+http://wiki.seeed.cc/Raspberry_Pi_Relay_Board_v1.0/
+http://www.micropik.com/PDF/dht11.pdf
