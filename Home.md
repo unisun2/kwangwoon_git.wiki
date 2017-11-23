@@ -16,5 +16,7 @@ IOT(Internet of Things)는 2005년에 사물인터넷에 대한 보고서를 발
 
 # Reference
 http://www.lirc.org/
+
 http://wiki.seeed.cc/Raspberry_Pi_Relay_Board_v1.0/
+
 http://www.micropik.com/PDF/dht11.pdf
